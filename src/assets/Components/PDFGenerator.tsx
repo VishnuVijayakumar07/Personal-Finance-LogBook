@@ -89,12 +89,12 @@ function PDFGenerator({ transactions, searchTerm = "" }: PDFGeneratorProps) {
             yPosition += 10;
             doc.setFont(undefined, 'normal');
             doc.setFontSize(10);
-            doc.text(`Total Income: $${totalIncome.toFixed(2)}`, 14, yPosition);
+            doc.text(`Total Income: Rs. ${totalIncome.toFixed(2)}`, 14, yPosition);
             yPosition += 10;
-            doc.text(`Total Expense: $${totalExpense.toFixed(2)}`, 14, yPosition);
+            doc.text(`Total Expense: Rs. ${totalExpense.toFixed(2)}`, 14, yPosition);
             yPosition += 10;
             doc.setFont(undefined, 'bold');
-            doc.text(`Balance: $${balance.toFixed(2)}`, 14, yPosition);
+            doc.text(`Balance: Rs. ${balance.toFixed(2)}`, 14, yPosition);
         }
         
         // Save the PDF

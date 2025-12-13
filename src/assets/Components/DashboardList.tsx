@@ -90,16 +90,16 @@ function DashboardList({ userId, onEdit, onRefreshReady }: DashboardListProps) {
                 <div className="dashboard-summary-content">
                     <div className="dashboard-summary-item">
                         <span className="dashboard-summary-label">Total Income:</span>
-                        <span className="dashboard-summary-value income-value">${totalIncome.toFixed(2)}</span>
+                        <span className="dashboard-summary-value income-value"> ₹{totalIncome.toFixed(2)}</span>
                     </div>
                     <div className="dashboard-summary-item">
                         <span className="dashboard-summary-label">Total Expenses:</span>
-                        <span className="dashboard-summary-value expense-value">${totalExpenses.toFixed(2)}</span>
+                        <span className="dashboard-summary-value expense-value"> ₹{totalExpenses.toFixed(2)}</span>
                     </div>
                     <div className="dashboard-summary-item">
                         <span className="dashboard-summary-label">Balance:</span>
                         <span className={`dashboard-summary-value balance-value ${isIncomeHigher ? 'positive' : 'negative'}`}>
-                            ${balance.toFixed(2)}
+                             ₹{balance.toFixed(2)}
                         </span>
                     </div>
                 </div>
