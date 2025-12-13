@@ -22,23 +22,29 @@ function PDFGenerator({ transactions, searchTerm = "" }: PDFGeneratorProps) {
 
         const doc = new jsPDF();
         
+        // Set site name
+        doc.setFontSize(16);
+        doc.setFont(undefined, 'bold');
+        doc.text("Personal Finance Logbook site", 14, 15);
+        
         // Set title
         doc.setFontSize(18);
-        doc.text("Transaction Report", 14, 20);
+        doc.text("Transaction Report", 14, 25);
         
         // Add date
         doc.setFontSize(10);
-        doc.text(`Generated on: ${new Date().toLocaleDateString()}`, 14, 30);
+        doc.setFont(undefined, 'normal');
+        doc.text(`Generated on: ${new Date().toLocaleDateString()}`, 14, 35);
         
         // Add search filter info if applicable
         if (searchTerm) {
-            doc.text(`Filtered by: "${searchTerm}"`, 14, 35);
+            doc.text(`Filtered by: "${searchTerm}"`, 14, 40);
         }
         
         // Table headers
         doc.setFontSize(12);
         doc.setFont(undefined, 'bold');
-        let yPosition = 45;
+        let yPosition = 50;
         doc.text("#", 14, yPosition);
         doc.text("Name", 25, yPosition);
         doc.text("Type", 70, yPosition);
@@ -51,16 +57,20 @@ function PDFGenerator({ transactions, searchTerm = "" }: PDFGeneratorProps) {
         transactions.forEach((item, index) => {
             if (yPosition > 270) {
                 doc.addPage();
-                yPosition = 20;
-                // Redraw headers on new page
+                // Redraw site name on new page
+                doc.setFontSize(16);
                 doc.setFont(undefined, 'bold');
+                doc.text("Personal Finance Logbook site", 14, 15);
+                // Redraw headers on new page
+                doc.setFontSize(12);
+                yPosition = 30;
                 doc.text("#", 14, yPosition);
                 doc.text("Name", 25, yPosition);
                 doc.text("Type", 70, yPosition);
                 doc.text("Amount", 95, yPosition);
                 doc.text("Date", 130, yPosition);
                 doc.setFont(undefined, 'normal');
-                yPosition = 30;
+                yPosition = 40;
             }
             
             doc.setFontSize(10);
