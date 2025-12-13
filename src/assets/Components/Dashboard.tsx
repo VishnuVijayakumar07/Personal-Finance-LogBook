@@ -145,7 +145,7 @@ function Dashboard() {
         <form className="dashboard-form" onSubmit={(e) => handleSubmit(e)} >
           {/* Name */}
           <div className="dashboard-form-group dashboard-form-group-wide">
-            <label className="dashboard-form-label">Name:</label>
+            <label className="dashboard-form-label">Transaction Name:</label>
             <input
               className="dashboard-form-input"
               type="text"

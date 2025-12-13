@@ -110,7 +110,7 @@ function DashboardList({ userId, onEdit, onRefreshReady }: DashboardListProps) {
                 <thead>
                     <tr>
                         <th>#</th>
-                        <th>Name</th>
+                        <th>Transaction Name</th>
                         <th>Type</th>
                         <th>Amount</th>
                         <th>Date</th>
