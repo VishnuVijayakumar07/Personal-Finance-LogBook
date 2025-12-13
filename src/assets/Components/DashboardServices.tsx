@@ -16,7 +16,7 @@ class DashboardServices {
         return updateDoc(dataDoc, dataWithUserId);
     }
 
-    deleteDasboarddatabyid = (id: string) => {
+    deleteDashboardDataById = (id: string) => {
         const dataDoc = doc(DB, "PersonalFinancelogBookUserData", id);
         return deleteDoc(dataDoc);
     }

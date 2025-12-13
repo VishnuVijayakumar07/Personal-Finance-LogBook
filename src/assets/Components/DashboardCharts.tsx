@@ -154,7 +154,7 @@ function DashboardCharts({ userId, onRefreshReady }: DashboardChartsProps) {
             legend: {
                 position: "top" as const,
                 labels: {
-                    color: "#FFFFFF",
+                    color: "#000000",
                     font: {
                         size: 14,
                         weight: "600" as const,
@@ -166,7 +166,7 @@ function DashboardCharts({ userId, onRefreshReady }: DashboardChartsProps) {
             title: {
                 display: true,
                 text: "Income vs Expenses Over Time",
-                color: "#FFD700",
+                color: "#4CAF50",
                 font: {
                     size: 18,
                     weight: "bold" as const,
@@ -178,9 +178,9 @@ function DashboardCharts({ userId, onRefreshReady }: DashboardChartsProps) {
             },
             tooltip: {
                 backgroundColor: "rgba(0, 0, 0, 0.8)",
-                titleColor: "#FFD700",
+                titleColor: "#4CAF50",
                 bodyColor: "#FFFFFF",
-                borderColor: "#FFD700",
+                borderColor: "#4CAF50",
                 borderWidth: 1,
                 padding: 12,
                 displayColors: true,
@@ -189,18 +189,18 @@ function DashboardCharts({ userId, onRefreshReady }: DashboardChartsProps) {
         scales: {
             x: {
                 ticks: {
-                    color: "#FFFFFF",
+                    color: "#000000",
                     font: {
                         size: 11,
                     },
                 },
                 grid: {
-                    color: "rgba(255, 215, 0, 0.2)",
+                    color: "rgba(76, 175, 80, 0.2)",
                 },
             },
             y: {
                 ticks: {
-                    color: "#FFFFFF",
+                    color: "#000000",
                     font: {
                         size: 11,
                     },
@@ -209,7 +209,7 @@ function DashboardCharts({ userId, onRefreshReady }: DashboardChartsProps) {
                     },
                 },
                 grid: {
-                    color: "rgba(255, 215, 0, 0.2)",
+                    color: "rgba(76, 175, 80, 0.2)",
                 },
             },
         },
@@ -251,7 +251,7 @@ function DashboardCharts({ userId, onRefreshReady }: DashboardChartsProps) {
             legend: {
                 position: "bottom" as const,
                 labels: {
-                    color: "#FFFFFF",
+                    color: "#000000",
                     font: {
                         size: 14,
                         weight: "600" as const,
@@ -263,7 +263,7 @@ function DashboardCharts({ userId, onRefreshReady }: DashboardChartsProps) {
             title: {
                 display: true,
                 text: "Income vs Expenses Distribution",
-                color: "#FFD700",
+                color: "#4CAF50",
                 font: {
                     size: 18,
                     weight: "bold" as const,
@@ -275,9 +275,9 @@ function DashboardCharts({ userId, onRefreshReady }: DashboardChartsProps) {
             },
             tooltip: {
                 backgroundColor: "rgba(0, 0, 0, 0.8)",
-                titleColor: "#FFD700",
+                titleColor: "#4CAF50",
                 bodyColor: "#FFFFFF",
-                borderColor: "#FFD700",
+                borderColor: "#4CAF50",
                 borderWidth: 1,
                 padding: 12,
                 callbacks: {
@@ -297,7 +297,7 @@ function DashboardCharts({ userId, onRefreshReady }: DashboardChartsProps) {
         return (
             <div className="dashboard-form-container">
                 <h2 className="dashboard-title">Charts</h2>
-                <div style={{ textAlign: "center", padding: "40px", color: "#FFFFFF" }}>
+                <div style={{ textAlign: "center", padding: "40px", color: "#000000" }}>
                     No transaction data available. Add transactions to see charts.
                 </div>
             </div>

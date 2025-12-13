@@ -14,8 +14,8 @@ ReactDOM.createRoot(document.getElementById('root')!).render(
   <Router>
     <Routes>
       <Route path='/' element={<App />} />
-      <Route path='/registraction' element={<AuthRoute><Registraction /></AuthRoute>} />
-      <Route path='/dashboard' element={<Dashboard />} />
+      <Route path='/registraction' element={<Registraction />} />
+      <Route path='/dashboard' element={<AuthRoute><Dashboard /></AuthRoute>} />
       <Route path='*' element={<Navigate to="/" />} />
     </Routes>
   </Router>

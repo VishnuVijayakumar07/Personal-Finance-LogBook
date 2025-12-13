@@ -22,6 +22,12 @@ const App: React.FC = () => {
             <img src={logo} alt='logo' className="logo" />
           </div>
           <h1>Personal Finance Logbook</h1>
+          <div className="about-project">
+            <p className="about-text">
+              Track your income and expenses with ease. Manage your personal finances, 
+              view detailed charts, and generate reports to stay on top of your financial goals.
+            </p>
+          </div>
           <button className="gold-login-button" onClick={handleLoginClick}>
             Login
           </button>

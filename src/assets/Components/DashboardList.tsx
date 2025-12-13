@@ -29,11 +29,11 @@ function DashboardList({ userId, onEdit, onRefreshReady }: DashboardListProps) {
         setDashboardDatas(data.docs.map((doc) => ({ ...doc.data(), id: doc.id } as DashboardItem)));
     };
 
-    const deleteDasboarddatabyid = async (id: string): Promise<void> => {
+    const deleteDashboardDataById = async (id: string): Promise<void> => {
         // Verify the transaction belongs to the current user before deleting
         const transaction = dashboardData.find(item => item.id === id);
         if (transaction) {
-            await DashboardServices.deleteDasboarddatabyid(id);
+            await DashboardServices.deleteDashboardDataById(id);
             getDashboardData();
         }
     };
@@ -130,7 +130,7 @@ function DashboardList({ userId, onEdit, onRefreshReady }: DashboardListProps) {
                                     <td>{doc.date}</td>
                                     <td>
                                         <button className="dashboard-action-button" onClick={() => onEdit(doc.id)}>Edit</button>
-                                        <button className="dashboard-action-button2" onClick={() => deleteDasboarddatabyid(doc.id)}>Delete</button>
+                                        <button className="dashboard-action-button2" onClick={() => deleteDashboardDataById(doc.id)}>Delete</button>
                                     </td>
                                 </tr>
                             );
